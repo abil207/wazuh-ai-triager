@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-25T14:10:00.000+1100",
+  "rule": {
+    "id": "5712",
+    "level": 10,
+    "description": "sshd: brute force trying to get access to the system."
+  },
+  "agent": {
+    "name": "ubuntu-victim"
+  },
+  "data": {
+    "srcip": "10.10.20.99"
+  },
+  "full_log": "Dec 25 14:10:00 ubuntu-victim sshd[2410]: Failed password for invalid user admin from 10.10.20.99 port 51234 ssh2"
+}

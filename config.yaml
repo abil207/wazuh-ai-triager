@@ -1,0 +1,7 @@
+ollama:
+  url: "http://10.10.20.4:11434/api/generate"
+  model: "llama3.2:1b"
+  timeout: 180
+
+triage:
+  high_severity_threshold: 8
